@@ -2,20 +2,21 @@
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%">
   
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Full%2DStack+ML+Developer;Building+Next%2DGen+AI+Systems;Exploring+Multi%2DAgent+Architectures;LangChain+%7C+LangGraph+%7C+RAG+Expert" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+Intern+%40+UBS;AI+Engineer+%7C+Full%2DStack+ML+Developer;Building+Next%2DGen+AI+Systems;Exploring+Multi%2DAgent+Architectures" alt="Typing SVG" />
 </a>
 
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<h3 align="center"> AI Engineer | Full-Stack ML Developer | Multi-Agent Systems Architect</h3>
+<h3 align="center">Designing scalable systems where intelligence meets engineering</h3>
 
 <p align="center">
   <em>
     Building production-grade AI systems that solve real-world problems<br>
     Specializing in <b>LangGraph</b>, <b>Multi-Agent Systems</b>, and <b>Generative AI Architectures</b><br>
-    B.Tech in Computer Science (AI & ML Specialization)
+    B.Tech in Computer Science (AI & ML Specialization)<br>
+    <b>AI Intern @ UBS</b>
   </em>
 </p>
 
@@ -24,11 +25,11 @@
 ## 👨‍💻 About Me
 
 
-I'm K. Hariprasaadh, an AI Engineer specializing in building intelligent systems that bridge cutting-edge research with production-ready applications. With a strong foundation in Computer Science and AI/ML, I architect end-to-end solutions that leverage the latest advancements in artificial intelligence.
+I'm K. Hariprasaadh, an AI Engineer specializing in building intelligent systems that bridge cutting-edge research with production-ready applications. I'm currently an **AI Intern at UBS**. With a strong foundation in Computer Science and AI/ML, I architect end-to-end solutions that leverage the latest advancements in artificial intelligence.
 
-My technical expertise spans across **Python, Java, and C++**, and modern **React, Next.js, and Tailwind CSS** for building intuitive frontend interfaces. I architect scalable APIs using **FastAPI** and deploy containerized applications through **Docker, AWS, and Firebase**.
+My technical expertise spans across **Python, Rust, Java, and C++**, and modern **React, Next.js, and Tailwind CSS** for building intuitive frontend interfaces. I architect scalable APIs using **FastAPI** and deploy containerized applications through **Docker, AWS, and Firebase**.
 
-What sets me apart is my deep specialization in **Generative AI and Large Language Models**. I design and implement complex **agentic workflows** using **LangChain and LangGraph**, orchestrate **RAG pipelines** with vector databases like **Qdrant and ChromaDB**, and integrate **Multi-Agent Communication Protocols** to enable collaborative AI systems. I fine-tune models from **Hugging Face** for domain-specific applications and architect systems where multiple LLMs communicate, share context, and reason collectively to solve complex, layered problems. My focus is on creating AI systems that are not just technically sound, but genuinely transformative.
+What sets me apart is my deep specialization in **Generative AI and Large Language Models**. I design and implement complex **agentic workflows** using **LangChain and LangGraph**, orchestrate **RAG pipelines** with vector databases like **Qdrant and ChromaDB**, and integrate **Multi-Agent Communication Protocols** to enable collaborative AI systems. I track experiments with **MLflow** and architect systems where multiple LLMs communicate, share context, and reason collectively to solve complex, layered problems. My focus is on creating AI systems that are not just technically sound, but genuinely transformative.
 
 
 ## 🔬 Current Focus
@@ -54,6 +55,7 @@ My goal is to architect AI systems where intelligence emerges not just from indi
 
 ### Languages & Core
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -64,6 +66,7 @@ My goal is to architect AI systems where intelligence emerges not just from indi
 ![LangGraph](https://img.shields.io/badge/🕸️_LangGraph-7F56D9?style=for-the-badge)
 ![Groq](https://img.shields.io/badge/Groq-FF3C3C?style=for-the-badge&logo=groq&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/🤗_HuggingFace-FFD21F?style=for-the-badge&logoColor=black)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B00?style=for-the-badge)
 ![Qdrant](https://img.shields.io/badge/Qdrant-FF4A4A?style=for-the-badge&logo=qdrant&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
